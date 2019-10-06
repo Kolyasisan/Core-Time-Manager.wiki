@@ -1,3 +1,5 @@
+# Quick Start Guide
+
 Core Time Manager is a custom Time Manager which behaves similarly to the Time class. Note: this class depends on Core Update Manager, so you need to install that as well (https://github.com/Kolyasisan/Core-Update-Manager).
 
 Here are all the variables that you can get:
